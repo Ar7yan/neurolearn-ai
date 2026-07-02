@@ -1,0 +1,309 @@
+{
+  "c1": {
+    "title": "Complete AI Engineering Bootcamp",
+    "modules": [
+      {
+        "id": "m1",
+        "title": "Module 1: Foundations of AI Engineering",
+        "lessons": [
+          { "id": "l1", "title": "Introduction to AI Engineering", "duration": "12:34", "type": "video", "completed": true, "youtubeId": "aircAruvnKk" },
+          { "id": "l2", "title": "Setting Up Your Environment", "duration": "18:20", "type": "video", "completed": true, "youtubeId": "aircAruvnKk" },
+          { "id": "l3", "title": "Understanding LLM Architecture", "duration": "24:15", "type": "video", "completed": false, "youtubeId": "aircAruvnKk" },
+          { "id": "l4", "title": "Module 1 Quiz", "duration": "10:00", "type": "quiz", "completed": false }
+        ]
+      },
+      {
+        "id": "m2",
+        "title": "Module 2: Prompt Engineering",
+        "lessons": [
+          { "id": "l5", "title": "Prompt Design Principles", "duration": "16:45", "type": "video", "completed": false, "youtubeId": "aircAruvnKk" },
+          { "id": "l6", "title": "Few-Shot & Chain-of-Thought", "duration": "21:10", "type": "video", "completed": false, "youtubeId": "aircAruvnKk" },
+          { "id": "l7", "title": "Building a RAG Pipeline", "duration": "28:30", "type": "video", "completed": false, "youtubeId": "aircAruvnKk" }
+        ]
+      },
+      {
+        "id": "m3",
+        "title": "Module 3: Fine-Tuning & Deployment",
+        "lessons": [
+          { "id": "l8", "title": "Fine-Tuning Fundamentals", "duration": "22:00", "type": "video", "completed": false, "youtubeId": "aircAruvnKk" },
+          { "id": "l9", "title": "Deploying to Production", "duration": "19:40", "type": "video", "completed": false, "youtubeId": "aircAruvnKk" },
+          { "id": "l10", "title": "Final Project Assignment", "duration": "—", "type": "assignment", "completed": false }
+        ]
+      }
+    ]
+  },
+  "c2": {
+    "title": "Modern React & Next.js Mastery",
+    "modules": [
+      {
+        "id": "m1",
+        "title": "Module 1: React Fundamentals",
+        "lessons": [
+          { "id": "l1", "title": "Introduction", "duration": "10:12", "type": "video", "completed": true, "youtubeId": "SqcY0GlETPk" },
+          { "id": "l2", "title": "Setup & Tooling", "duration": "14:30", "type": "video", "completed": true, "youtubeId": "SqcY0GlETPk" },
+          { "id": "l3", "title": "Components & Props", "duration": "20:05", "type": "video", "completed": true, "youtubeId": "SqcY0GlETPk" },
+          { "id": "l4", "title": "Routing with React Router", "duration": "17:50", "type": "video", "completed": false, "youtubeId": "SqcY0GlETPk" }
+        ]
+      },
+      {
+        "id": "m2",
+        "title": "Module 2: Next.js & Server Rendering",
+        "lessons": [
+          { "id": "l5", "title": "App Router Basics", "duration": "23:15", "type": "video", "completed": false, "youtubeId": "SqcY0GlETPk" },
+          { "id": "l6", "title": "Server Components", "duration": "19:00", "type": "video", "completed": false, "youtubeId": "SqcY0GlETPk" },
+          { "id": "l7", "title": "Module 2 Quiz", "duration": "08:00", "type": "quiz", "completed": false }
+        ]
+      }
+    ]
+  },
+  "c3": {
+    "title": "Machine Learning A-Z: Foundations",
+    "modules": [
+      {
+        "id": "m1",
+        "title": "Module 1: ML Fundamentals",
+        "lessons": [
+          { "id": "l1", "title": "What is Machine Learning?", "duration": "14:20", "type": "video", "completed": false, "youtubeId": "GwIo3gDZCVQ" },
+          { "id": "l2", "title": "Types of ML Algorithms", "duration": "18:45", "type": "video", "completed": false, "youtubeId": "GwIo3gDZCVQ" },
+          { "id": "l3", "title": "Python for ML", "duration": "22:10", "type": "video", "completed": false, "youtubeId": "GwIo3gDZCVQ" }
+        ]
+      },
+      {
+        "id": "m2",
+        "title": "Module 2: Supervised Learning",
+        "lessons": [
+          { "id": "l4", "title": "Linear Regression", "duration": "20:30", "type": "video", "completed": false, "youtubeId": "GwIo3gDZCVQ" },
+          { "id": "l5", "title": "Classification Models", "duration": "24:00", "type": "video", "completed": false, "youtubeId": "GwIo3gDZCVQ" },
+          { "id": "l6", "title": "Module 2 Quiz", "duration": "10:00", "type": "quiz", "completed": false }
+        ]
+      }
+    ]
+  },
+  "c4": {
+    "title": "System Design Interview Prep",
+    "modules": [
+      {
+        "id": "m1",
+        "title": "Module 1: Core Concepts",
+        "lessons": [
+          { "id": "l1", "title": "What is System Design?", "duration": "15:20", "type": "video", "completed": true, "youtubeId": "UzLMhqg3_Wc" },
+          { "id": "l2", "title": "Scalability Fundamentals", "duration": "22:40", "type": "video", "completed": false, "youtubeId": "UzLMhqg3_Wc" },
+          { "id": "l3", "title": "Load Balancing", "duration": "18:15", "type": "video", "completed": false, "youtubeId": "UzLMhqg3_Wc" }
+        ]
+      },
+      {
+        "id": "m2",
+        "title": "Module 2: Distributed Systems",
+        "lessons": [
+          { "id": "l4", "title": "CAP Theorem Explained", "duration": "20:00", "type": "video", "completed": false, "youtubeId": "UzLMhqg3_Wc" },
+          { "id": "l5", "title": "Database Sharding", "duration": "25:30", "type": "video", "completed": false, "youtubeId": "UzLMhqg3_Wc" },
+          { "id": "l6", "title": "Case Study Assignment", "duration": "—", "type": "assignment", "completed": false }
+        ]
+      }
+    ]
+  },
+  "c5": {
+    "title": "Data Structures & Algorithms Deep Dive",
+    "modules": [
+      {
+        "id": "m1",
+        "title": "Module 1: Core Data Structures",
+        "lessons": [
+          { "id": "l1", "title": "Arrays & Strings", "duration": "16:10", "type": "video", "completed": true, "youtubeId": "RBSGKlAvoiM" },
+          { "id": "l2", "title": "Linked Lists", "duration": "19:25", "type": "video", "completed": true, "youtubeId": "RBSGKlAvoiM" },
+          { "id": "l3", "title": "Stacks & Queues", "duration": "17:40", "type": "video", "completed": true, "youtubeId": "RBSGKlAvoiM" },
+          { "id": "l4", "title": "Trees & Graphs", "duration": "26:50", "type": "video", "completed": false, "youtubeId": "RBSGKlAvoiM" }
+        ]
+      },
+      {
+        "id": "m2",
+        "title": "Module 2: Algorithms",
+        "lessons": [
+          { "id": "l5", "title": "Sorting Algorithms", "duration": "23:15", "type": "video", "completed": false, "youtubeId": "RBSGKlAvoiM" },
+          { "id": "l6", "title": "Dynamic Programming", "duration": "30:00", "type": "video", "completed": false, "youtubeId": "RBSGKlAvoiM" },
+          { "id": "l7", "title": "Module 2 Quiz", "duration": "12:00", "type": "quiz", "completed": false }
+        ]
+      }
+    ]
+  },
+  "c6": {
+    "title": "AWS Cloud Practitioner to Solutions Architect",
+    "modules": [
+      {
+        "id": "m1",
+        "title": "Module 1: AWS Basics",
+        "lessons": [
+          { "id": "l1", "title": "Introduction to AWS", "duration": "13:40", "type": "video", "completed": false, "youtubeId": "ulprqHHWlng" },
+          { "id": "l2", "title": "EC2 & Compute", "duration": "21:20", "type": "video", "completed": false, "youtubeId": "ulprqHHWlng" },
+          { "id": "l3", "title": "S3 & Storage", "duration": "18:00", "type": "video", "completed": false, "youtubeId": "ulprqHHWlng" }
+        ]
+      },
+      {
+        "id": "m2",
+        "title": "Module 2: Architecture Patterns",
+        "lessons": [
+          { "id": "l4", "title": "Designing Resilient Systems", "duration": "24:10", "type": "video", "completed": false, "youtubeId": "ulprqHHWlng" },
+          { "id": "l5", "title": "Cost Optimization", "duration": "16:30", "type": "video", "completed": false, "youtubeId": "ulprqHHWlng" },
+          { "id": "l6", "title": "Module 2 Quiz", "duration": "10:00", "type": "quiz", "completed": false }
+        ]
+      }
+    ]
+  },
+  "c7": {
+    "title": "Ethical Hacking & Penetration Testing",
+    "modules": [
+      {
+        "id": "m1",
+        "title": "Module 1: Fundamentals",
+        "lessons": [
+          { "id": "l1", "title": "Introduction to Ethical Hacking", "duration": "15:50", "type": "video", "completed": false, "youtubeId": "3Kq1MIfTWCE" },
+          { "id": "l2", "title": "Setting Up Kali Linux", "duration": "20:15", "type": "video", "completed": false, "youtubeId": "3Kq1MIfTWCE" },
+          { "id": "l3", "title": "Reconnaissance Techniques", "duration": "22:30", "type": "video", "completed": false, "youtubeId": "3Kq1MIfTWCE" }
+        ]
+      },
+      {
+        "id": "m2",
+        "title": "Module 2: Network Security",
+        "lessons": [
+          { "id": "l4", "title": "Network Scanning", "duration": "19:40", "type": "video", "completed": false, "youtubeId": "3Kq1MIfTWCE" },
+          { "id": "l5", "title": "Exploitation Basics", "duration": "26:00", "type": "video", "completed": false, "youtubeId": "3Kq1MIfTWCE" },
+          { "id": "l6", "title": "Capstone Assignment", "duration": "—", "type": "assignment", "completed": false }
+        ]
+      }
+    ]
+  },
+  "c8": {
+    "title": "Docker & Kubernetes for Developers",
+    "modules": [
+      {
+        "id": "m1",
+        "title": "Module 1: Docker Basics",
+        "lessons": [
+          { "id": "l1", "title": "Introduction to Containers", "duration": "12:20", "type": "video", "completed": true, "youtubeId": "3c-iBn73dDE" },
+          { "id": "l2", "title": "Writing Dockerfiles", "duration": "17:45", "type": "video", "completed": true, "youtubeId": "3c-iBn73dDE" },
+          { "id": "l3", "title": "Docker Compose", "duration": "19:30", "type": "video", "completed": false, "youtubeId": "3c-iBn73dDE" }
+        ]
+      },
+      {
+        "id": "m2",
+        "title": "Module 2: Kubernetes",
+        "lessons": [
+          { "id": "l4", "title": "K8s Architecture", "duration": "23:10", "type": "video", "completed": false, "youtubeId": "3c-iBn73dDE" },
+          { "id": "l5", "title": "Deployments & Services", "duration": "21:00", "type": "video", "completed": false, "youtubeId": "3c-iBn73dDE" },
+          { "id": "l6", "title": "Module 2 Quiz", "duration": "10:00", "type": "quiz", "completed": false }
+        ]
+      }
+    ]
+  },
+  "c9": {
+    "title": "Prompt Engineering & LLM Applications",
+    "modules": [
+      {
+        "id": "m1",
+        "title": "Module 1: Prompting Basics",
+        "lessons": [
+          { "id": "l1", "title": "Introduction to Prompting", "duration": "10:15", "type": "video", "completed": false, "youtubeId": "aircAruvnKk" },
+          { "id": "l2", "title": "Zero-Shot vs Few-Shot", "duration": "14:30", "type": "video", "completed": false, "youtubeId": "aircAruvnKk" },
+          { "id": "l3", "title": "Building LLM Apps", "duration": "18:20", "type": "video", "completed": false, "youtubeId": "aircAruvnKk" }
+        ]
+      },
+      {
+        "id": "m2",
+        "title": "Module 2: Advanced Techniques",
+        "lessons": [
+          { "id": "l4", "title": "Chain-of-Thought Prompting", "duration": "16:00", "type": "video", "completed": false, "youtubeId": "aircAruvnKk" },
+          { "id": "l5", "title": "Final Quiz", "duration": "08:00", "type": "quiz", "completed": false }
+        ]
+      }
+    ]
+  },
+  "c10": {
+    "title": "Full-Stack JavaScript: Zero to Deployed",
+    "modules": [
+      {
+        "id": "m1",
+        "title": "Module 1: Backend Foundations",
+        "lessons": [
+          { "id": "l1", "title": "Node.js Basics", "duration": "16:40", "type": "video", "completed": false, "youtubeId": "Oe421EPjeBE" },
+          { "id": "l2", "title": "Express.js Setup", "duration": "19:10", "type": "video", "completed": false, "youtubeId": "Oe421EPjeBE" },
+          { "id": "l3", "title": "Connecting MongoDB", "duration": "21:25", "type": "video", "completed": false, "youtubeId": "Oe421EPjeBE" }
+        ]
+      },
+      {
+        "id": "m2",
+        "title": "Module 2: Deployment",
+        "lessons": [
+          { "id": "l4", "title": "REST API Design", "duration": "20:00", "type": "video", "completed": false, "youtubeId": "Oe421EPjeBE" },
+          { "id": "l5", "title": "Deploying Your App", "duration": "15:30", "type": "video", "completed": false, "youtubeId": "Oe421EPjeBE" },
+          { "id": "l6", "title": "Final Project", "duration": "—", "type": "assignment", "completed": false }
+        ]
+      }
+    ]
+  },
+  "c11": {
+    "title": "Deep Learning with PyTorch",
+    "modules": [
+      {
+        "id": "m1",
+        "title": "Module 1: PyTorch Fundamentals",
+        "lessons": [
+          { "id": "l1", "title": "Tensors & Autograd", "duration": "18:15", "type": "video", "completed": false, "youtubeId": "V_xro1bcAuA" },
+          { "id": "l2", "title": "Building Neural Networks", "duration": "24:40", "type": "video", "completed": false, "youtubeId": "V_xro1bcAuA" },
+          { "id": "l3", "title": "Training Loops", "duration": "22:10", "type": "video", "completed": false, "youtubeId": "V_xro1bcAuA" }
+        ]
+      },
+      {
+        "id": "m2",
+        "title": "Module 2: Computer Vision",
+        "lessons": [
+          { "id": "l4", "title": "Convolutional Networks", "duration": "27:00", "type": "video", "completed": false, "youtubeId": "V_xro1bcAuA" },
+          { "id": "l5", "title": "Module 2 Quiz", "duration": "12:00", "type": "quiz", "completed": false }
+        ]
+      }
+    ]
+  },
+  "c12": {
+    "title": "Cloud Security Fundamentals",
+    "modules": [
+      {
+        "id": "m1",
+        "title": "Module 1: Security Basics",
+        "lessons": [
+          { "id": "l1", "title": "Cloud Security Overview", "duration": "14:00", "type": "video", "completed": false, "youtubeId": "jI8IKpjiCSM" },
+          { "id": "l2", "title": "Identity & Access Management", "duration": "19:30", "type": "video", "completed": false, "youtubeId": "jI8IKpjiCSM" },
+          { "id": "l3", "title": "Zero Trust Architecture", "duration": "20:15", "type": "video", "completed": false, "youtubeId": "jI8IKpjiCSM" }
+        ]
+      },
+      {
+        "id": "m2",
+        "title": "Module 2: Compliance",
+        "lessons": [
+          { "id": "l4", "title": "Compliance Frameworks", "duration": "17:45", "type": "video", "completed": false, "youtubeId": "jI8IKpjiCSM" },
+          { "id": "l5", "title": "Final Quiz", "duration": "10:00", "type": "quiz", "completed": false }
+        ]
+      }
+    ]
+  },
+  "c13": {
+    "title": "Advanced System Design: Real-World Case Studies",
+    "modules": [
+      {
+        "id": "m1",
+        "title": "Module 1: Real-World Systems",
+        "lessons": [
+          { "id": "l1", "title": "Designing a URL Shortener", "duration": "20:20", "type": "video", "completed": false, "youtubeId": "UzLMhqg3_Wc" },
+          { "id": "l2", "title": "Designing a Chat System", "duration": "24:15", "type": "video", "completed": false, "youtubeId": "UzLMhqg3_Wc" },
+          { "id": "l3", "title": "Designing a News Feed", "duration": "22:40", "type": "video", "completed": false, "youtubeId": "UzLMhqg3_Wc" }
+        ]
+      },
+      {
+        "id": "m2",
+        "title": "Module 2: Trade-offs & Scaling",
+        "lessons": [
+          { "id": "l4", "title": "Handling Trade-offs", "duration": "18:00", "type": "video", "completed": false, "youtubeId": "UzLMhqg3_Wc" },
+          { "id": "l5", "title": "Case Study Assignment", "duration": "—", "type": "assignment", "completed": false }
+        ]
+      }
+    ]
+  }
+}

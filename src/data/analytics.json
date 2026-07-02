@@ -1,0 +1,50 @@
+{
+  "stats": {
+    "totalHours": 142,
+    "completionRate": 78,
+    "learningStreak": 23,
+    "coursesCompleted": 9
+  },
+  "learningProgress": [
+    { "date": "Jun 1", "hours": 2.1 },
+    { "date": "Jun 5", "hours": 3.4 },
+    { "date": "Jun 10", "hours": 2.8 },
+    { "date": "Jun 15", "hours": 4.2 },
+    { "date": "Jun 20", "hours": 3.9 },
+    { "date": "Jun 25", "hours": 5.1 },
+    { "date": "Jun 30", "hours": 4.6 }
+  ],
+  "weeklyActivity": [
+    { "day": "Mon", "minutes": 45 },
+    { "day": "Tue", "minutes": 78 },
+    { "day": "Wed", "minutes": 32 },
+    { "day": "Thu", "minutes": 90 },
+    { "day": "Fri", "minutes": 65 },
+    { "day": "Sat", "minutes": 110 },
+    { "day": "Sun", "minutes": 55 }
+  ],
+  "focusScore": 84,
+  "performance": [
+    { "subject": "Quizzes", "score": 88 },
+    { "subject": "Assignments", "score": 76 },
+    { "subject": "Consistency", "score": 92 },
+    { "subject": "Engagement", "score": 81 }
+  ],
+  "achievements": [
+    { "id": 1, "title": "7-Day Streak", "icon": "Flame", "unlocked": true },
+    { "id": 2, "title": "First Course Complete", "icon": "Trophy", "unlocked": true },
+    { "id": 3, "title": "Quiz Master", "icon": "Award", "unlocked": true },
+    { "id": 4, "title": "50 Hours Logged", "icon": "Clock", "unlocked": false }
+  ],
+  "leaderboard": [
+    { "rank": 1, "name": "Wei Zhang", "avatar": "WZ", "xp": 12400 },
+    { "rank": 2, "name": "You", "avatar": "Y", "xp": 11850, "isUser": true },
+    { "rank": 3, "name": "Isabella Cruz", "avatar": "IC", "xp": 10920 },
+    { "rank": 4, "name": "Omar Farouk", "avatar": "OF", "xp": 9640 }
+  ],
+  "goals": [
+    { "id": 1, "label": "Complete AI Bootcamp", "progress": 65 },
+    { "id": 2, "label": "Study 100 hours this quarter", "progress": 42 },
+    { "id": 3, "label": "Maintain 30-day streak", "progress": 77 }
+  ]
+}

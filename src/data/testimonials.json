@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "name": "Sarah Chen",
+    "role": "Software Engineer @ Stripe",
+    "avatar": "SC",
+    "quote": "The AI tutor explained a concept in 2 minutes that I'd been stuck on for a week. This feels like the future of learning.",
+    "rating": 5
+  },
+  {
+    "id": 2,
+    "name": "Marcus Johnson",
+    "role": "ML Engineer @ Scale AI",
+    "avatar": "MJ",
+    "quote": "The auto-generated quizzes after each lecture are genuinely useful. I retain so much more than passive video watching.",
+    "rating": 5
+  },
+  {
+    "id": 3,
+    "name": "Priya Patel",
+    "role": "Frontend Developer @ Vercel",
+    "avatar": "PP",
+    "quote": "Best course platform I've used. The analytics dashboard keeps me accountable and the roadmap feature is genuinely smart.",
+    "rating": 5
+  },
+  {
+    "id": 4,
+    "name": "David Kim",
+    "role": "DevOps Lead @ Datadog",
+    "avatar": "DK",
+    "quote": "Smart Notes alone saved me hours of manual note-taking. Everything is organized and searchable automatically.",
+    "rating": 5
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "user": {
+    "name": "Aryan Pratap Singh",
+    "role": "Full-Stack Developer",
+    "avatar": "AS",
+    "bio": "Building AI-powered products and leveling up my full-stack skills, one course at a time.",
+    "joined": "January 2025",
+    "location": "New Delhi, India"
+  },
+  "stats": {
+    "coursesEnrolled": 14,
+    "coursesCompleted": 9,
+    "certificatesEarned": 3,
+    "totalHours": 142
+  },
+  "skills": [
+    { "name": "React", "level": 88 },
+    { "name": "System Design", "level": 72 },
+    { "name": "Python", "level": 65 },
+    { "name": "Machine Learning", "level": 58 },
+    { "name": "Cloud Computing", "level": 47 }
+  ],
+  "certificates": [
+    {
+      "id": 1,
+      "title": "Modern React & Next.js Mastery",
+      "issuedDate": "May 12, 2026",
+      "instructor": "James Whitfield",
+      "gradient": "from-cyan-500 to-blue-600"
+    },
+    {
+      "id": 2,
+      "title": "Data Structures & Algorithms Deep Dive",
+      "issuedDate": "March 3, 2026",
+      "instructor": "Priya Sharma",
+      "gradient": "from-pink-500 to-rose-600"
+    },
+    {
+      "id": 3,
+      "title": "Docker & Kubernetes for Developers",
+      "issuedDate": "January 20, 2026",
+      "instructor": "Alex Petrov",
+      "gradient": "from-sky-500 to-cyan-600"
+    }
+  ],
+  "learningActivity": [
+    { "month": "Jan", "hours": 12 },
+    { "month": "Feb", "hours": 18 },
+    { "month": "Mar", "hours": 15 },
+    { "month": "Apr", "hours": 22 },
+    { "month": "May", "hours": 28 },
+    { "month": "Jun", "hours": 31 }
+  ]
+}
